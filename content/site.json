@@ -9,6 +9,7 @@
     { "label": "Contact", "href": "/contact/" }
   ],
   "action": { "label": "Call us", "href": "tel:+15550100" },
+  "url": "https://site-test.carapace.workers.dev",
   "currency": "USD",
   "business": {
     "type": "HomeAndConstructionBusiness",

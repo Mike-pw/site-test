@@ -4,4 +4,4 @@ Notes for the next agent. What the site is for, anything the owner asked for tha
 
 - This is a trial site for evaluating Carapace. Fernside Windows is made up, and so are its prices, phone number, email and hours. A notice on every page says so.
 - `/price/` has a price calculator, made with the `input`, `calc` and `output` blocks. Its rates match the plans on `/services/`: change both together.
-- `url` isn't set in `content/site.json`. Set it before this site is used for real.
+- `url` in `content/site.json` is the free Cloudflare address. Change it when the site gets a domain of its own.
