@@ -1,1 +1,4 @@
-[]
+[
+  { "from": "/services/", "to": "/events/" },
+  { "from": "/price/", "to": "/parties/" }
+]

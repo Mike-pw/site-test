@@ -1,20 +1,27 @@
 {
-  "name": "Fernside Windows",
+  "name": "Moonglide Roller Arena",
   "setup": false,
-  "notice": "A sample site for trying out Carapace. Fernside Windows is made up.",
+  "notice": "A sample site for trying out Carapace. Moonglide is made up, so don't lace up just yet.",
   "nav": [
-    { "label": "Home", "href": "/" },
-    { "label": "Services", "href": "/services/" },
-    { "label": "Get a price", "href": "/price/" },
+    { "label": "This week", "href": "/events/" },
+    { "label": "Find your groove", "href": "/groove/" },
+    { "label": "Parties", "href": "/parties/" },
+    { "label": "First time?", "href": "/first-time/" },
     { "label": "Contact", "href": "/contact/" }
   ],
-  "action": { "label": "Call us", "href": "tel:+15550100" },
+  "footer": "Keep on rollin'.",
+  "action": { "label": "Book a party", "href": "/parties/" },
   "url": "https://site-test.carapace.workers.dev",
   "currency": "USD",
+  "colourSwitch": true,
   "business": {
-    "type": "HomeAndConstructionBusiness",
-    "phone": "+1 555 0100",
-    "email": "hello@example.com",
-    "hours": [{ "days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "opens": "08:00", "closes": "17:00" }]
+    "type": "SportsActivityLocation",
+    "phone": "+1 555 0170",
+    "email": "groove@example.com",
+    "hours": [
+      { "days": ["Mon", "Tue", "Wed", "Thu"], "opens": "18:00", "closes": "22:00" },
+      { "days": ["Fri", "Sat"], "opens": "12:00", "closes": "23:59" },
+      { "days": ["Sun"], "opens": "14:00", "closes": "21:00" }
+    ]
   }
 }

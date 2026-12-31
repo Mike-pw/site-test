@@ -1,63 +1,78 @@
 ---
-title: Window cleaning for homes and shops
-description: Fernside Windows cleans windows, frames and gutters for homes and shops. See what we do and work out a price in a minute.
+title: Roller skating seven nights a week
+description: Moonglide Roller Arena is a 1970s roller disco with something on every night, from beginner lessons to the Friday Freakout.
 shape: landing
 ---
 
-{% hero .opening %}
-# Clean windows, without the fuss
+{% hero image="./hero.jpg" decorative=true layout="cover" .marquee %}
+# Lace up. Get down.
 
-We clean the glass, the frames and the sills, and we tidy up before we go.
+Eight wheels, one mirror ball and a different party every night of the week.
 
 {% stack direction="row" gap="sm" %}
-{% button href="/price/" label="Work out a price" /%}
+{% button href="/events/" label="What's on tonight" /%}
 
-{% button href="/services/" label="See what we do" tone="plain" /%}
+{% button href="/first-time/" label="First time skating?" tone="plain" /%}
 {% /stack %}
 {% /hero %}
 
-{% section width="full" tone="soft" %}
-## What we clean
+{% section width="full" .rays %}
+## Something's rollin' every night
 
-{% grid columns=3 .jobs %}
-{% card border="top" %}
-{% icon name="house" /%}
-
-### Homes
-
-Inside, outside or both, on a day that suits you.
-{% /card %}
-
-{% card border="top" %}
-{% icon name="store" /%}
-
-### Shops
-
-Before you open, so the glass is dry when customers arrive.
-{% /card %}
-
-{% card border="top" %}
-{% icon name="droplets" /%}
-
-### Gutters
-
-Cleared by hand and rinsed through.
-{% /card %}
-{% /grid %}
+{% lineup tonight="Tonight!" %}
+{% collection
+   from="events"
+   show="night, price"
+   sort="order"
+   columns=4
+   heading=3 /%}
+{% /lineup %}
 {% /section %}
 
-{% section width="full" %}
-## How it works
+{% section width="full" tone="dark" align="center" .booth %}
+{% disco on="Hit the lights" off="House lights up" %}
+## See that button?
 
-{% steps direction="row" %}
-1. **Work out a price.** Count your windows and see the total.
-1. **Pick a day.** Call or email and we agree a time.
-1. **We clean.** You don't need to be home for the outside.
-{% /steps %}
+Everybody wants to press it.
+{% /disco %}
 {% /section %}
 
-{% section width="full" tone="solid" align="center" %}
-## Ready for clear glass?
+{% section width="full" .arches %}
+## The scene
 
-{% button href="/contact/" label="Get in touch" /%}
+{% carousel label="Pictures from the skating scene" %}
+{% figure caption="Brooklyn, 1979" %}
+![A couple in satin shirts leaning back on roller skates](./scene-couple.jpg)
+{% /figure %}
+
+{% figure caption="Dreamland, Margate" %}
+![A long arched hall with a Roller Disco sign glowing at the far end](./scene-hall.jpg)
+{% /figure %}
+
+{% figure caption="The silver jumpsuit. Respect" %}
+![A singer in a shiny silver jumpsuit leaning on a keyboard](./scene-silver.jpg)
+{% /figure %}
+
+{% figure caption="It's good for you. A poster said so" %}
+![A painted poster of a couple skating arm in arm, headed For Health's Sake Roller Skate](./scene-poster.jpg)
+{% /figure %}
+
+{% figure caption="Derby under the chandeliers, Atlanta" %}
+![A roller derby game under chandeliers, with a referee in stripes](./scene-derby.jpg)
+{% /figure %}
+
+{% figure caption="Lights down, wheels up" %}
+![Skaters in a dark rink behind a curl of blue light](./scene-lights.jpg)
+{% /figure %}
+{% /carousel %}
+
+Real photos from real rinks. [See who took them](/credits/).
+{% /section %}
+
+{% section width="full" image="./party.jpg" align="center" .stripes %}
+## Your birthday. Our mirror ball.
+
+Private floor, pizza by the stack and a DJ who takes requests.
+
+{% button href="/parties/" label="Price up a party" /%}
 {% /section %}

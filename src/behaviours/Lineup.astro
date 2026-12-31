@@ -1,0 +1,21 @@
+---
+// Holds the week's events, in order from Monday to Sunday. The script marks the one that is on today.
+// With scripts off it is the plain list.
+const { tonight } = Astro.props;
+---
+<div class="lineup" data-tonight={tonight}><slot /></div>
+<script>
+  for (const lineup of document.querySelectorAll<HTMLElement>('.lineup')) {
+    const titles = lineup.querySelectorAll('h2, h3');
+    const title = titles.length === 7 ? titles[(new Date().getDay() + 6) % 7] : undefined;
+    const card = title?.closest('a');
+    if (!title || !card) continue;
+    const flag = document.createElement('span');
+    flag.className = 'lineup-flag';
+    flag.textContent = lineup.dataset.tonight ?? '';
+    title.before(flag);
+    card.classList.add('lineup-tonight');
+    // Tonight goes first, in the page itself, so the keyboard and a screen reader meet it first too.
+    card.parentElement?.prepend(card);
+  }
+</script>

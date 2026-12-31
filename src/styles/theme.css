@@ -6,42 +6,96 @@
  * node_modules/@carapace-cms/astro/styles/carapace.css.
  */
 
-/* Manrope, for headings and the site's name. One file kept in the repo (SIL Open Font License, see src/assets/fonts/). */
+/* Shrikhand for headings and Outfit for text. Both are SIL Open Font License, see src/assets/fonts/. */
 @font-face {
-  font-family: 'Manrope';
+  font-family: 'Shrikhand';
   font-style: normal;
-  font-weight: 200 800;
+  font-weight: 400;
   font-display: swap;
-  src: url('../assets/fonts/manrope-latin-wght-normal.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
-    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  src: url('../assets/fonts/shrikhand-latin-400-normal.woff2') format('woff2');
 }
 
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../assets/fonts/outfit-latin-wght-normal.woff2') format('woff2');
+}
+
+/* By day: cream shag, burnt orange, mustard, teal and chocolate. */
 :root {
-  --accent: #0f5c4d; /* buttons, and the solid band */
-  --on-accent: #ffffff;
-  --accent-ink: #0f5c4d; /* links */
-  --paper: #fbfaf5;
-  --paper-2: #eef2ea;
-  --ink: #12302a;
-  --band: #0c2620;
-  --on-ink-faint: #93a89f; /* small print in the footer */
-  --heading-weight: 700;
-  --heading-scale: 1.12;
-  --radius: 4px;
-  --button-radius: 4px;
-  --font-heading: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --paper: #fff3d6;
+  --paper-2: #ffe3ab;
+  --line: #e2b878;
+  --line-strong: #8a4a26;
+  --text: #43211a;
+  --muted: #6b3d2c;
+  --ink: #4a1c10;
+  --band: #45180f;
+  --on-ink: #ffd98a;
+  --on-ink-soft: #ffe9c2;
+  --on-ink-muted: #f7d9ae;
+  --on-ink-faint: #dcae83;
+  --cover: #2c0a1c;
+  --on-cover: #fff6e0;
+  --accent: #b93a14;
+  --on-accent: #fff6e0;
+  --accent-ink: #9c2f0e;
+  --note: #b06a00;
+  --note-soft: #ffe9bd;
+  --note-line: #e5b45c;
+  --tip: #14685f;
+  --tip-soft: #dcefd9;
+  --tip-line: #8fc3b2;
+  --shadow: 8px 8px 0 #f2a41f;
+
+  --font: 'Outfit', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-heading: 'Shrikhand', 'Cooper Black', Georgia, serif;
+  --heading-weight: 400;
+  --heading-tracking: 0;
+  --heading-scale: 1.3;
+
+  --radius: 28px;
+  --radius-sm: 16px;
+  --card-border: 3px;
+  --card-padding: 1.25rem;
+  --button-weight: 700;
+  --field-border: 3px;
+  --section-space: 5.5rem;
+  --speed: 220ms;
+  --ease: cubic-bezier(0.3, 1.6, 0.6, 1);
+
+  /* The site's own: the five stripes, read by custom.css. */
+  --stripe-1: #b93a14;
+  --stripe-2: #e8731c;
+  --stripe-3: #f2a41f;
+  --stripe-4: #ffe3ab;
+  --stripe-5: #1c7a70;
 }
 
+/* By night: the house lights go down. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #7fd6bf;
-    --on-accent: #0c211c;
-    --accent-ink: #8fe0ca;
-    --paper: #0c211c;
-    --paper-2: #16332c;
-    --line: #2b4d44;
-    --ink: #ffffff;
-    --band: #16332c;
+    --paper: #230c1e;
+    --paper-2: #3a1530;
+    --line: #6b3358;
+    --line-strong: #c77f55;
+    --text: #ffe9c7;
+    --muted: #ecc5a5;
+    --ink: #ffcf6b;
+    --band: #160612;
+    --on-ink: #ffcf6b;
+    --on-ink-faint: #cf9f86;
+    --accent: #ff9d2e;
+    --on-accent: #2b0d14;
+    --accent-ink: #ffb765;
+    --note: #ffb93d;
+    --note-soft: #43240f;
+    --note-line: #875217;
+    --tip: #6fd3c0;
+    --tip-soft: #123633;
+    --tip-line: #2a6a62;
+    --shadow: 8px 8px 0 #c2410c;
   }
 }

@@ -4,12 +4,14 @@
 // until content/site.json says "setup": false.
 import Default from '@carapace-cms/astro/layouts/Default.astro';
 import site from '../../content/site.json';
+import logo from '../assets/logo.svg';
 import Setup from '../setup/Setup.astro';
 
 const { page } = Astro.props;
 ---
 <Default page={page}>
   <link slot="head" rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <span slot="brand" class="moon-brand"><img src={logo.src} width="40" height="40" alt="" />{site.name}</span>
   <slot />
   {site.setup && <Setup />}
 </Default>

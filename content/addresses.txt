@@ -2,5 +2,17 @@
 # A line is never taken out. When a page moves or goes, say so in content/redirects.json.
 /
 /contact/
+/credits/
+/events/
+/events/derby-thursday/
+/events/friday-freakout/
+/events/mellow-monday/
+/events/saturday-family-jam/
+/events/slow-jam-wednesday/
+/events/soul-sunday/
+/events/two-dollar-tuesday/
+/first-time/
+/groove/
+/parties/
 /price/
 /services/
