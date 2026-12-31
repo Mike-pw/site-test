@@ -1,5 +1,19 @@
 {
-  "name": "My new site",
-  "setup": true,
-  "nav": [{ "label": "Home", "href": "/" }]
+  "name": "Fernside Windows",
+  "setup": false,
+  "notice": "A sample site for trying out Carapace. Fernside Windows is made up.",
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Services", "href": "/services/" },
+    { "label": "Get a price", "href": "/price/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "action": { "label": "Call us", "href": "tel:+15550100" },
+  "currency": "USD",
+  "business": {
+    "type": "HomeAndConstructionBusiness",
+    "phone": "+1 555 0100",
+    "email": "hello@example.com",
+    "hours": [{ "days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "opens": "08:00", "closes": "17:00" }]
+  }
 }

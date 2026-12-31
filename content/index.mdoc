@@ -1,10 +1,63 @@
 ---
-title: Your site is live
-description: A new Carapace site, already on the internet. Tell an AI agent what it is for and it builds your pages.
+title: Window cleaning for homes and shops
+description: Fernside Windows cleans windows, frames and gutters for homes and shops. See what we do and work out a price in a minute.
+shape: landing
 ---
 
-# Your site is live
+{% hero .opening %}
+# Clean windows, without the fuss
 
-This is a placeholder page. Your site is already on the internet, and every change you approve goes live automatically.
+We clean the glass, the frames and the sills, and we tidy up before we go.
 
-The next step is to tell an AI agent what your site is for. It will ask a few questions and build your pages.
+{% stack direction="row" gap="sm" %}
+{% button href="/price/" label="Work out a price" /%}
+
+{% button href="/services/" label="See what we do" tone="plain" /%}
+{% /stack %}
+{% /hero %}
+
+{% section width="full" tone="soft" %}
+## What we clean
+
+{% grid columns=3 .jobs %}
+{% card border="top" %}
+{% icon name="house" /%}
+
+### Homes
+
+Inside, outside or both, on a day that suits you.
+{% /card %}
+
+{% card border="top" %}
+{% icon name="store" /%}
+
+### Shops
+
+Before you open, so the glass is dry when customers arrive.
+{% /card %}
+
+{% card border="top" %}
+{% icon name="droplets" /%}
+
+### Gutters
+
+Cleared by hand and rinsed through.
+{% /card %}
+{% /grid %}
+{% /section %}
+
+{% section width="full" %}
+## How it works
+
+{% steps direction="row" %}
+1. **Work out a price.** Count your windows and see the total.
+1. **Pick a day.** Call or email and we agree a time.
+1. **We clean.** You don't need to be home for the outside.
+{% /steps %}
+{% /section %}
+
+{% section width="full" tone="solid" align="center" %}
+## Ready for clear glass?
+
+{% button href="/contact/" label="Get in touch" /%}
+{% /section %}

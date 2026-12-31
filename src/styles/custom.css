@@ -6,3 +6,14 @@
  * Give a block a name and style the name: {% section .intro %} is .intro here.
  * Read colours and sizes from the names, such as var(--accent), so a rule follows light and dark.
  */
+
+/* The home page opens on a wash of the accent colour, with a thick rule down the side. */
+.opening {
+  border-left: 6px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 3rem clamp(1.25rem, 5vw, 3.5rem);
+}
+
+.jobs h3 {
+  color: var(--accent-ink);
+}

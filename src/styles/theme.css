@@ -18,17 +18,30 @@
 }
 
 :root {
-  --accent: #ff7a59; /* a form's button, the ring round whatever has the keyboard's focus, and the edge of a quote */
-  --on-accent: #0d1b2a; /* the words on that button. They need 4.5:1 against --accent */
-  --accent-ink: #c2410c; /* links. They need 4.5:1 against the page */
-  --font-heading: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; /* headings and the site's name */
+  --accent: #0f5c4d; /* buttons, and the solid band */
+  --on-accent: #ffffff;
+  --accent-ink: #0f5c4d; /* links */
+  --paper: #fbfaf5;
+  --paper-2: #eef2ea;
+  --ink: #12302a;
+  --band: #0c2620;
+  --on-ink-faint: #93a89f; /* small print in the footer */
+  --heading-weight: 700;
+  --heading-scale: 1.12;
+  --radius: 4px;
+  --button-radius: 4px;
+  --font-heading: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 }
 
-/* The same three colours for a visitor whose device is set to dark. Change a colour above, and change it here too. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #ff7a59;
-    --on-accent: #0d1b2a;
-    --accent-ink: #ff9d85;
+    --accent: #7fd6bf;
+    --on-accent: #0c211c;
+    --accent-ink: #8fe0ca;
+    --paper: #0c211c;
+    --paper-2: #16332c;
+    --line: #2b4d44;
+    --ink: #ffffff;
+    --band: #16332c;
   }
 }
