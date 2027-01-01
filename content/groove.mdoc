@@ -1,0 +1,88 @@
+---
+title: Find your groove
+description: Three quick questions about how you skate and who you bring, and we tell you which night at Moonglide is yours.
+shape: landing
+---
+
+{% section width="full" .rays %}
+# What's your groove?
+
+Three questions. No wrong answers, only wobbly ones.
+
+{% card .quiz %}
+{% input
+   name="skill"
+   label="How's your skating?"
+   type="select"
+   options="Pick one: 0, I hug the wall: 1, I can do a lap: 2, I skate backwards for fun: 3" /%}
+
+{% input
+   name="crew"
+   label="Who's coming with you?"
+   type="select"
+   options="Pick one: 0, Just me: 1, Somebody special: 2, The kids: 3, The whole crew: 4" /%}
+
+{% input
+   name="wild"
+   label="How wide are your flares? (1 is sensible, 10 is a sail)"
+   type="range"
+   value=5
+   min=1
+   max=10 /%}
+{% /card %}
+
+{% calc name="ready" formula="skill > 0 and crew > 0" /%}
+
+{% callout visible="not ready" %}
+Answer the first two and your night appears right here.
+{% /callout %}
+
+{% card visible="ready and crew = 3" tone="dark" .result %}
+## You're a Saturday Family Jam
+
+Races, limbo and a hokey pokey you can't escape.
+
+{% button href="/events/saturday-family-jam/" label="See Saturday" /%}
+{% /card %}
+
+{% card visible="ready and crew = 2" tone="dark" .result %}
+## You're a Slow Jam Wednesday
+
+Hold hands. It's romantic, and it's also how you'll stay upright.
+
+{% button href="/events/slow-jam-wednesday/" label="See Wednesday" /%}
+{% /card %}
+
+{% card
+   visible="ready and (crew = 1 or crew = 4) and skill = 1"
+   tone="dark"
+   .result %}
+## You're a Mellow Monday
+
+Slow songs, soft lights and a wall that's always there for you.
+
+{% button href="/events/mellow-monday/" label="See Monday" /%}
+{% /card %}
+
+{% card
+   visible="ready and (crew = 1 or crew = 4) and skill > 1 and wild > 5"
+   tone="dark"
+   .result %}
+## You're a Friday Freakout
+
+With flares like that, there was never any doubt.
+
+{% button href="/events/friday-freakout/" label="See Friday" /%}
+{% /card %}
+
+{% card
+   visible="ready and (crew = 1 or crew = 4) and skill > 1 and wild < 6"
+   tone="dark"
+   .result %}
+## You're a Soul Sunday
+
+Smooth, unhurried and all on vinyl.
+
+{% button href="/events/soul-sunday/" label="See Sunday" /%}
+{% /card %}
+{% /section %}

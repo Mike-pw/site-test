@@ -1,0 +1,35 @@
+---
+shape: landing
+---
+
+{% section width="full" .ticket %}
+# {% $title %}
+
+{% $description %}
+
+{% grid columns=2 %}
+{% stat value=$price label="At the door" /%}
+
+{% card border="none" %}
+**When:** {% $night %}
+
+**Who:** {% $crowd %}
+
+**Wear:** {% $wear %}
+{% /card %}
+{% /grid %}
+{% /section %}
+
+## How the night rolls
+
+{% body /%}
+
+{% section width="full" tone="solid" align="center" .stripes %}
+## See you on the floor
+
+{% stack direction="row" gap="sm" %}
+{% button href="/events/" label="See the whole week" /%}
+
+{% button href="/first-time/" label="New to skating?" tone="plain" /%}
+{% /stack %}
+{% /section %}

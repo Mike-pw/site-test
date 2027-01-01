@@ -1,0 +1,67 @@
+---
+title: Roller disco parties
+description: Book a roller disco party at Moonglide. Count your skaters, add pizza and the DJ, and see the price before you call.
+shape: landing
+---
+
+{% hero image="./party.jpg" decorative=true layout="cover" .marquee %}
+# Party like it's 1977
+
+Birthdays, work dos and reunions. You bring the people, we bring the wheels.
+{% /hero %}
+
+{% section width="full" .arches %}
+## Price up your party
+
+{% grid columns=2 align="center" %}
+{% card .quiz %}
+{% input
+   name="skaters"
+   label="How many skaters?"
+   type="range"
+   value=12
+   min=6
+   max=60 /%}
+
+{% input name="pizza" label="Pizza for everyone" type="checkbox" /%}
+
+{% input name="dj" label="Our DJ, taking requests" type="checkbox" /%}
+
+{% input name="fog" label="The fog machine" type="checkbox" /%}
+{% /card %}
+
+{% stack .total %}
+{% calc name="bill_skate" formula="skaters * 9" /%}
+
+{% calc name="bill_pizza" formula="pizza * roundup(skaters * 3 / 8) * 16" /%}
+
+{% calc name="bill_dj" formula="dj * 75" /%}
+
+{% calc name="bill_fog" formula="fog * 20" /%}
+
+{% calc name="due" formula="total(bill)" /%}
+
+{% calc name="each" formula="roundup(due / skaters)" /%}
+
+### ${% output value="due" /%} for {% output value="skaters" /%} skaters
+
+About ${% output value="each" /%} each. Skate hire is in the price.
+
+{% card visible="skaters > 40" tone="dark" %}
+Over 40? That's the whole floor. Call us and we'll shut the doors for you.
+{% /card %}
+
+{% button href="tel:+15550170" label="Call to book" /%}
+{% /stack %}
+{% /grid %}
+{% /section %}
+
+{% section width="full" tone="dark" .stripes %}
+## How it goes down
+
+{% steps direction="row" %}
+1. **Pick a night.** Call us and we'll find you a slot.
+1. **Tell us shoe sizes.** Skates are laced and waiting.
+1. **Roll in.** Cake first or cake last. We don't judge.
+{% /steps %}
+{% /section %}

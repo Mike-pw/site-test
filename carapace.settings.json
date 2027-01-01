@@ -1,3 +1,14 @@
 {
-  "layout": "./src/layouts/Site.astro"
+  "layout": "./src/layouts/Site.astro",
+  "collections": {
+    "events": {
+      "pages": true,
+      "fields": {
+        "night": { "type": "string", "required": true, "label": "When" },
+        "price": { "type": "string", "required": true, "label": "At the door" },
+        "crowd": { "type": "string", "required": true, "label": "Who" },
+        "wear": { "type": "string", "required": true, "label": "Wear" }
+      }
+    }
+  }
 }

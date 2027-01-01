@@ -1,10 +1,78 @@
 ---
-title: Your site is live
-description: A new Carapace site, already on the internet. Tell an AI agent what it is for and it builds your pages.
+title: Roller skating seven nights a week
+description: Moonglide Roller Arena is a 1970s roller disco with something on every night, from beginner lessons to the Friday Freakout.
+shape: landing
 ---
 
-# Your site is live
+{% hero image="./hero.jpg" decorative=true layout="cover" .marquee %}
+# Lace up. Get down.
 
-This is a placeholder page. Your site is already on the internet, and every change you approve goes live automatically.
+Eight wheels, one mirror ball and a different party every night of the week.
 
-The next step is to tell an AI agent what your site is for. It will ask a few questions and build your pages.
+{% stack direction="row" gap="sm" %}
+{% button href="/events/" label="What's on tonight" /%}
+
+{% button href="/first-time/" label="First time skating?" tone="plain" /%}
+{% /stack %}
+{% /hero %}
+
+{% section width="full" .rays %}
+## Something's rollin' every night
+
+{% lineup tonight="Tonight!" %}
+{% collection
+   from="events"
+   show="night, price"
+   sort="order"
+   columns=4
+   heading=3 /%}
+{% /lineup %}
+{% /section %}
+
+{% section width="full" tone="dark" align="center" .booth %}
+{% disco on="Hit the lights" off="House lights up" %}
+## See that button?
+
+Everybody wants to press it.
+{% /disco %}
+{% /section %}
+
+{% section width="full" .arches %}
+## The scene
+
+{% carousel label="Pictures from the skating scene" %}
+{% figure caption="Brooklyn, 1979" %}
+![A couple in satin shirts leaning back on roller skates](./scene-couple.jpg)
+{% /figure %}
+
+{% figure caption="Dreamland, Margate" %}
+![A long arched hall with a Roller Disco sign glowing at the far end](./scene-hall.jpg)
+{% /figure %}
+
+{% figure caption="The silver jumpsuit. Respect" %}
+![A singer in a shiny silver jumpsuit leaning on a keyboard](./scene-silver.jpg)
+{% /figure %}
+
+{% figure caption="It's good for you. A poster said so" %}
+![A painted poster of a couple skating arm in arm, headed For Health's Sake Roller Skate](./scene-poster.jpg)
+{% /figure %}
+
+{% figure caption="Derby under the chandeliers, Atlanta" %}
+![A roller derby game under chandeliers, with a referee in stripes](./scene-derby.jpg)
+{% /figure %}
+
+{% figure caption="Lights down, wheels up" %}
+![Skaters in a dark rink behind a curl of blue light](./scene-lights.jpg)
+{% /figure %}
+{% /carousel %}
+
+Real photos from real rinks. [See who took them](/credits/).
+{% /section %}
+
+{% section width="full" image="./party.jpg" align="center" .stripes %}
+## Your birthday. Our mirror ball.
+
+Private floor, pizza by the stack and a DJ who takes requests.
+
+{% button href="/parties/" label="Price up a party" /%}
+{% /section %}
