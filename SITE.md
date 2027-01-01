@@ -7,6 +7,6 @@ Notes for the next agent. What the site is for, anything the owner asked for tha
 - The week is a collection, `content/events/`, one file a night. `order` is the day, 1 for Monday to 7 for Sunday. `lineup` needs all seven.
 - Two blocks of the site's own, in `src/blocks.mjs`, each with a small script. `lineup` moves tonight's event to the front, by the visitor's clock (home and `/events/`). `disco` is the mirror ball and its button (home). Its lights drift, never flash, and stop by themselves.
 - `/groove/` is a quiz and `/parties/` a price calculator, both made with Carapace's own `input`, `calc` and `visible`.
-- `share.jpg`, in `content/` and `content/events/`, is the picture a shared link shows, with the name and headline drawn in. Each event uses its own photo.
+- `src/assets/share/` holds the picture a shared link shows, one a page, named after the page with `-` for `/`. The headline, and an event's time and price, are drawn in, so replace the picture when those words change. `Site.astro` picks it. An event's `image` is only its card's photo.
 - Photos are from Wikimedia Commons. Add or swap one, and update `/credits/` in the same change: most licences ask for the credit.
 - `url` in `content/site.json` is the free Cloudflare address. Change it when the site gets a domain of its own.
